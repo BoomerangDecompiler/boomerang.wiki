@@ -1,0 +1,3 @@
+## General program structure
+
+TODO
